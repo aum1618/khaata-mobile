@@ -1,0 +1,44 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Secrets
+/server/serviceAccountKey.json
+/server/node_modules
+
+# More secrets / keys
+serviceAccountKey*.json
+**/serviceAccountKey*.json
+*-firebase-adminsdk-*.json
+google-services.json
+*.jks
+*.keystore
+keystore.properties
+.env
+.env.*
+!.env.example
+.dev.vars
+.dev.vars.*
+!.dev.vars.example
+
+# Dependencies and build output
+node_modules/
+/worker/node_modules
+/worker/.wrangler
+/worker/.cloudflare
+/worker/dist
+.firebase/
+firebase-debug.log
+.kotlin/
