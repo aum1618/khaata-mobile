@@ -1,0 +1,9 @@
+{
+  "name": "khaata-push-server",
+  "version": "1.0.0",
+  "description": "Turns Firestore notification requests into FCM pushes for Khaata",
+  "main": "index.js",
+  "scripts": { "start": "node index.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "firebase-admin": "^13.0.0" }
+}
